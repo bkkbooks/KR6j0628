@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0628/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說拔除罪障呪王經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1396.xml
+    old_id: T21n1396
+hash: sha256:270a5b66c7ff9d000603c558857e72cbe171ef3a939c02dad4944a907dfab959

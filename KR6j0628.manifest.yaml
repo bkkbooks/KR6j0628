@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6j0628/v1
+canonical_location: https://kanripo.org/bkk/KR6j0628/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說拔除罪障呪王經
+  identifiers:
+    alt_id:
+    - T21n1396
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1396.xml
+    old_id: T21n1396
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0628_000.yaml, hash: 'sha256:270a5b66c7ff9d000603c558857e72cbe171ef3a939c02dad4944a907dfab959'}
+  - {seq: 1, filename: KR6j0628_001.yaml, hash: 'sha256:6e4dacad5f56911f28a05bb603e2da33e0fc7e3b545ab188cf2b4b5ec6649fe2'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0628_001.markers.yaml, hash: 'sha256:9652487c7dab407a3639b75b51e19b0a8c58b2d2b155165fa9effc98b87cfa5a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0628_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 789
+  label: 佛說拔除罪障呪王經一卷
+  type: juan
+  level: 1
+hash: sha256:ebbba60b29aec248dbf680061f3a6c7d01889b4c7ba6c6bc97d1b0148653a50c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
